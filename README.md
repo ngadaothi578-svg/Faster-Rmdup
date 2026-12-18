@@ -1,4 +1,4 @@
-# Faster-Rmdup
+# Faster-Rmdup(python3)
 Clustering UMIs with Hamming distance less than 1.
 Make it faster (O(n) time) by using hash table and 2-bit encoding.
 Now only supprts UMI-tools-directional.
